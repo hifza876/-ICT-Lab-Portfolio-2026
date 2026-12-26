@@ -32,6 +32,8 @@ To organize my lab work and improve my programming.
 
 [GitHub] (https://github.com) 
 
+Updated from local computer using Git.
+
 
 
 
